@@ -1,0 +1,21 @@
+src/worktree-safety.cts
+  s_4f5a27a94fed7e::t_e5e2dc955b09cf 597-609,616-626
+tests/worktree-safety.test.cjs
+  s_4f5a27a94fed7e::t_30d6f2a08ecfca 1254-1256,1328-1329,1384-1385,1427,1457-1458,1526,1550,1553,1556,1584-1587,1618,1624,1631,1658-1659,1691,1693,1696-1697,1703,1731-1732,1771,1773-1849
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "d618ae39969e05b2f133f47a134202aadd20b252",
+  "prompts": {},
+  "sessions": {
+    "s_4f5a27a94fed7e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7516bde5-3ff2-446a-b299-f1e435fea36f",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Harish Chandramowli <harish@flairesoftware.com>"
+    }
+  }
+}
