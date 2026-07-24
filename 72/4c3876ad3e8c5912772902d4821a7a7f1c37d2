@@ -1,0 +1,19 @@
+.changeset/gallant-otters-dart.md
+  s_4f5a27a94fed7e::t_27c953a4255d2e 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "724c3876ad3e8c5912772902d4821a7a7f1c37d2",
+  "prompts": {},
+  "sessions": {
+    "s_4f5a27a94fed7e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7516bde5-3ff2-446a-b299-f1e435fea36f",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Harish Chandramowli <harish@flairesoftware.com>"
+    }
+  }
+}
